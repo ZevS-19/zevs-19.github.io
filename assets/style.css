@@ -17,3 +17,9 @@
 @media(max-width:760px){.timeline article{grid-template-columns:1fr;gap:8px;padding:20px 0}.cert-grid{grid-template-columns:1fr}.cert-card{min-height:0;padding:15px 17px}.metric-grid{gap:18px 12px}.metric-grid strong{font-size:26px}.metric-grid span{font-size:12px}.hero{min-height:0}.footer-inner{display:flex}.brand-name{font-size:13px}}
 
 .cert-scan{display:flex;flex-direction:column;gap:8px;margin-top:14px;color:var(--accent);font-size:13px;text-decoration:none}.cert-scan img{width:100%;height:230px;object-fit:contain;background:#11161b;border-radius:5px}.cert-scan:hover span{text-decoration:underline}
+
+/* v1.2 — public DeepAudit release links */
+.project-actions{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 15px}
+.project-actions .button{min-height:44px;gap:10px;text-align:center;line-height:1.35}
+.project-main .project-terms{font-size:12px;line-height:1.55;margin:0;color:var(--muted)}
+@media(max-width:760px){.project-actions{flex-direction:column;align-items:stretch}.project-actions .button{width:100%;justify-content:center}}
